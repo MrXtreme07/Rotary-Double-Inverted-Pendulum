@@ -1,0 +1,784 @@
+﻿!== RecurDyn 2024 (10.2.45184.2024.10210) Service Pack 1 ==
+//  ANALYSIS INFORMATION  //
+< Model Name Information >
+16
+'Anirudh_Recurdyn'
+16
+'Anirudh_Recurdyn'
+< Simulation Information >
+  0.000000000000000e+00 0
+ -1.000000000000000e+00
+  1.000000000000000e-08 
+1
+1
+0
+0
+1
+0 0 0 0 0
+0
+0
+2
+0
+1 10 10 10
+1
+0
+  1.000000000000000e-09
+-1 1000 1 1 1 0
+0
+0   1.000000000000000e-03 
+0   1.000000000000000e-03 
+0  1.000000000000000e+100 0 
+  1.000000000000000e+00
+1
+0
+1
+0 0
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+1
+0   0.000000000000000e+00
+1   3.000000000000000e+01
+1
+  1.000000000000000e+00
+0 0 31 100 3  1 0   1.000000000000000e+01 0 2
+0 0
+0   1.000000000000000e+00
+1
+0 0
+0
+0
+0
+1
+0  -1.000000000000000e+00
+0 1000
+0
+0
+0
+200   1.000000000000000e+00   1.000000000000000e+01
+0
+0
+1
+100
+1
+0
+0 2 1
+0
+0
+1
+0 0
+0
+1
+0
+1
+1
+0
+1
+1
+1
+  2.000000000000000e+00   5.000000000000000e-02   1.000000000000000e+00
+0
+NONE
+0
+0
+  0.000000000000000e+00
+1 0 0
+0 0
+0
+0
+30
+0
+0
+-1
+< Integration Information >
+  1.000000000000000e-06   5.000000000000000e-03   1.000000000000000e-03 2 1    1.000000000000000e+00 100 1 1 0    0.000000000000000e+00   0.000000000000000e+00 0 1
+< Quasi Static Analysis >
+  1.000000000000000e-03 100 4    1.000000000000000e-05   1.000000000000000e-05   2.000000000000000e+00 0    1.000000000000000e+00   2.000000000000000e+01   1.000000000000000e+01 0 1   0
+< Kinematics Analysis >
+0   1.000000000000000e-03 100
+< Eigenvalue Analysis >
+0   0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 30 10 0 0 0   1.000000000000000e-02
+0   0.000000000000000e+00 
+< Control & CoLink Interface >
+0   1.000000000000000e-02 60 10 0 0 0 200000001 0
+< Solver Type Information >
+4 0 4 1   1.000000000000000e+00   0.000000000000000e+00 0 100
+< debug type >
+0 0 0
+< Each Number of COMMAND Information >
+6 6 0 0 0  0 0 0 0 0  0 0 19 0 0  0 0 0 0 0  0 0 0
+0 0 0 0  0 0 0 0 0  0 0 0  0 0 0  0 0  0 0 0 0 0
+0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 0
+0 0 0 0 0  0 0 0 0 0  0 0 0 0  0 0 0 0 0  0 0
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 0
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 0
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 100 100 0 0  0 0
+0 0 0 0 0  0 0 0 0 7  0 0 0 0 0  0 0 0 1 0  0 0 0 0 0  0 0 0 0 0  0
+0 0 0 0 0  0 0 0 0 0  32 4 0 0 0  0 0
+0 0 0 0 0  0 0 0 0 0  0 0 0
+0 0 0 0 0  0 0 0 0 0
+0 0 0 1 0  0 0 0 0 0  0 0
+< Total Number of ParticleWall = 0 >
+0
+< Particle Simulation Setting >
+0 0 1.000000
+< Total Number of ParticleVessel = 0 >
+0
+< Particle MPS Simulation Setting >
+0 1.000000
+< Total Number of PS System = 0 >
+0
+< License Information >
+7 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 0
+0
+< Endtime Conditions >
+0 NONE
+NONE
+0 NONE
+NONE
+0
+1 0
+'Anirudh_Recurdyn_02\Anirudh_Recurdyn'
+1
+0
+< String Entity Information >
+< Entity Name Information >
+1 6 'Ground'
+NULL 1 0
+2 20 'Ground.InertiaMarker'
+NULL 1 0
+3 14 'Ground.Marker1'
+NULL 2 0
+4 7 'Encoder'
+NULL 3 0
+5 10 'Encoder.CM'
+NULL 4 0
+6 15 'Encoder.Marker1'
+NULL 5 0
+7 5 'Print'
+NULL 4 0
+8 8 'Print.CM'
+NULL 6 0
+9 13 'Print.Marker1'
+NULL 7 0
+10 13 'Print.Marker2'
+NULL 8 0
+11 13 'Print.Marker3'
+NULL 9 0
+12 8 'Encoder1'
+NULL 5 0
+13 11 'Encoder1.CM'
+NULL 10 0
+14 16 'Encoder1.Marker1'
+NULL 11 0
+15 16 'Encoder1.Marker2'
+NULL 12 0
+16 6 'Print1'
+NULL 6 0
+17 9 'Print1.CM'
+NULL 13 0
+18 14 'Print1.Marker1'
+NULL 14 0
+19 5 'Body1'
+NULL 7 0
+20 8 'Body1.CM'
+NULL 15 0
+21 13 'Body1.Marker1'
+NULL 16 0
+22 13 'Body1.Marker2'
+NULL 17 0
+23 5 'Motor'
+NULL 8 0
+24 8 'Motor.CM'
+NULL 18 0
+25 13 'Motor.Marker1'
+NULL 19 0
+26 13 'Motor.Marker2'
+NULL 20 0
+27 6 'Fixed1'
+NULL 1 0
+28 6 'Fixed2'
+NULL 2 0
+29 6 'Fixed3'
+NULL 3 0
+30 9 'RevJoint1'
+NULL 4 0
+31 9 'RevJoint2'
+NULL 5 0
+32 9 'RevJoint3'
+NULL 6 0
+1 'N'
+2 'kg'
+2 'mm'
+1 's'
+< Stop By Condition >
+1 0
+1
+1
+  0.000000000000000e+00 1
+1000
+1
+0
+< Output File Generation >
+1 1 1 1 1 1 1 1
+0 0 0 1 0
+1 1 1 0 1
+< Body Table >
+3
+2
+5
+6
+4
+1
+7
+< Joint Table >
+7 6 8 6 0 0 0 0 0 0
+6 2 2 6 0 0 0 0 0 0
+2 1 8 3 0 0 0 0 0 0
+2 5 2 6 0 0 0 0 0 0
+5 3 2 6 0 0 0 0 0 0
+3 4 8 6 0 0 0 0 0 0
+< CUT Joint Table >
+< Flexible Body Table >
+< Tire TPF/RDF Information >
+0  0  0  0  0  0  0
+< Track RDF Information >
+< Unit Information >
+  1.000000000000000e+00   1.000000000000000e+00   1.000000000000000e-03   1.000000000000000e+00 
+< Each Number of Nodal Flex Information >
+0 0 0 0 0 0  0 0 0 0 0 0  0 0 0 0 0  0 0 0 0 0 0 0
+0 0 0 0 1 0  0 0  0 0 0 0 0 0 0  0 0 0 0 0 0 0 0  0 0 0 0 0 0 0 0
+0 0 0 0 0  0 -1 1 0  0 1 1 0  0 0 0 0 1  0 0 0 0 0  0 0 0 0 0  0 0 0
+1 1 1 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 1  0 0 0
+< Each Number of ANCF Information >
+0
+0
+< Each Number of Nodal Flex Contact Information >
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0
+< Each Number of MTT Information >
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0
+< Each Number of MTT 3D Information >
+0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0 0
+< Each Number of R2R Roller Information >
+0 0 0 0 0
+< Each Number of Belt and Pulley Information >
+0 0 0 0 0 0 0 0 0 0
+0 
+< TIRE TOOLKIT Information >
+0 0 0 0 0 0 
+< DRIVER TOOLKIT Information >
+0 
+< Each Number of Chain Information >
+0 0 0 0 0 0
+< Each Number of Track Information >
+0 0 0 0 1
+< Each Number of Frequency Response Analysis Information >
+0 0 0 0
+< Gravity Information >
+  1.000000000000000e+03   0.000000000000000e+00  -9.806650000000000e+03   0.000000000000000e+00 
+< Body Information >
+< Expression Information >
+< Performance Index Information >
+< Performance Index Output Information >
+< Particle Information >
+< Total Number of ParticleWall = 0 >
+< Total Number of ParticleVessel = 0 >
+< Total Number of Wall = 0 >
+< Joint Information >
+1 27 2 19 1 1 0
+  6.500000000000040e+01  -6.143766421759910e+01   8.051275371915060e+01 
+  6.500000000000040e+01  -6.143766421759910e+01   8.151275371915060e+01 
+  6.600000000000040e+01  -6.143766421759910e+01   8.051275371915060e+01 
+ -1.431224140446830e-05  -2.212958085489870e+01   1.546466761348881e-01 
+ -1.431224140446830e-05  -2.212958085489870e+01   1.154646676134888e+00 
+  9.999856877585955e-01  -2.212958085489870e+01   1.546466761348881e-01 
+0
+0
+4 30 20 8 1 4 0
+ -1.431224170289624e-05   2.202041914510130e+01   4.046466761349876e-01 
+ -1.431224170289624e-05   2.302041914510130e+01   4.046466761349876e-01 
+  9.999856877582971e-01   2.202041914510130e+01   4.046466761349876e-01 
+ -5.919640455104513e-03  -3.503108709108800e+01  -2.726662116849212e+00 
+ -5.919640455104513e-03  -3.403108709108800e+01  -2.726662116849212e+00 
+  9.940803595448955e-01  -3.503108709108800e+01  -2.726662116849212e+00 
+0
+  0.000000000000000e+00   0.000000000000000e+00 
+1 
+  1.000000000000000e-02   0.000000000000000e+00  -1.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 0
+0
+0
+2 28 7 5 0 2 0
+ -5.919640455104513e-03   5.968912908911999e+00  -6.726662116849212e+00 
+ -5.919640455104513e-03   5.968912908911999e+00  -5.726662116849212e+00 
+  9.940803595448955e-01   5.968912908911999e+00  -6.726662116849212e+00 
+ -1.377069330205956e-01  -9.483830275023308e-04  -1.605773488967731e+01 
+ -1.377069330205956e-01  -9.483830275023308e-04  -1.505773488967731e+01 
+  8.622930669794044e-01  -9.483830275023308e-04  -1.605773488967731e+01 
+0
+0
+5 31 9 16 1 5 0
+ -5.919640455104513e-03   5.968912908911999e+00  -1.172666211684921e+01 
+ -5.919640455104513e-03   5.968912908911999e+00  -1.072666211684921e+01 
+  9.940803595448955e-01   5.968912908911999e+00  -1.172666211684921e+01 
+ -2.556687650618983e-01  -4.456687688084300e+01   3.515099387550899e+01 
+ -2.556687650618983e-01  -4.456687688084300e+01   3.615099387550899e+01 
+  7.443312349381017e-01  -4.456687688084300e+01   3.515099387550899e+01 
+0
+  0.000000000000000e+00   0.000000000000000e+00 
+1 
+  1.000000000000000e-02   0.000000000000000e+00  -1.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 0
+0
+0
+6 32 17 12 1 6 0
+ -2.556338315530979e-01   5.543312311915111e+01  -1.934900612449100e+01 
+ -2.556338315530979e-01   5.543312311915111e+01  -1.834900612449100e+01 
+  7.443661684469021e-01   5.543312311915111e+01  -1.934900612449100e+01 
+ -1.377069330206950e-01   9.483830280032635e-04   2.105773488967731e+01 
+ -1.377069330206950e-01   9.483830280032635e-04   2.205773488967731e+01 
+  8.622930669793050e-01   9.483830280032635e-04   2.105773488967731e+01 
+0
+  0.000000000000000e+00   0.000000000000000e+00 
+1 
+  1.000000000000000e-02   0.000000000000000e+00  -1.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 0
+0
+0
+3 29 11 14 1 3 0
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+ -1.378278301992992e-01  -3.518177203446299e+01  -1.681185999924451e+01 
+ -1.378278301992992e-01  -3.518177203446299e+01  -1.581185999924451e+01 
+  8.621721698007008e-01  -3.518177203446299e+01  -1.681185999924451e+01 
+0
+0
+< Cut Joint Information >
+< JFriction Information >
+< Cartesian Driving Constraint Information >
+< Relative Driving Constraint Information >
+< Coupler Information >
+< Actuator for MBD/RFLEX FRA >
+< MBD/RFLEX FRA Information >
+< TSG Information >
+< TSG Actuator Information >
+< TSG Sensor Information >
+< Gear Force Information >
+< Translational Spring/Damper Information >
+< Rotational Spring/Damper Information >
+< Bushing Information >
+< Sforce Information >
+< Gforce Information >
+< Vforce Information >
+< Vtorque Information >
+< Field Information >
+< Meta Model Force Information >
+< Generalized Meta Model Force Information >
+< Generic Road Information >
+< Tire Information >
+< Sftire Information >
+< Force Property Information >
+< Beam Information >
+< Plate Information >
+< Flexible Information >
+< RFlex output set >
+< Inplane Contact Information >
+< Sphere To Surface Contact Information >
+< Surface To Surface Contact Information >
+< Surface Information >
+< Curve To Curve Contact Information >
+< Curve Information >
+< Contact Surface Information >
+< Sensor Surface Information >
+< Cylinder to Patch Contact Information >
+< Patch to Patch Contact Information >
+< Solid to Solid Contact Information >
+< TRACK to ROAD Contact Information >
+< 2D Cam Contact Information >
+< 2D Cam Line Contact Information >
+< Circle In Circle Contact Information >
+< Circle To Circle Contact Information >
+< Circle In Arc Contact Information >
+< Circle To Arc Contact Information >
+< Sphere In Cylinder Contact Information >
+< Sphere To Cylinder Contact Information >
+< Sphere To CONE Contact Information >
+< Sphere In CONE Contact Information >
+< Cylinder In Cylinder Contact Information >
+< Cylinder To Cylinder Contact Information >
+< Cone In Cone Contact Information >
+< Cone To Cone Contact Information >
+< Sphere In Box Contact Information >
+< Sphere To Box Contact Information >
+< Sphere In Torus Contact Information >
+< Sphere To Torus Contact Information >
+< Cylinder To Box Contact Information >
+< Sphere In ArcRev Contact Information >
+< Sphere vs ArcRev Contact Information >
+< Sphere vs ArcExtrude Contact Information >
+< Sphere To Sphere Contact Information >
+< Sphere In Sphere Contact Information >
+< MMS D-type iner/outer Contact Information >
+< GGEOMFNODE Information >
+< GGEOM Information >
+< GGEOMCONTACT Information >
+< Material Information >
+< FE spring property Information >
+< FE dbush property Information >
+< FE beam2 property Information >
+< FE fheight1D property Information >
+< FE shell property Information >
+< FE solid property Information >
+< FE rbe property Information >
+< Nodal Flexible Body Information >
+< ShaftModeler Information >
+< FE Spring Information >
+< FE dbush Information >
+< FE Beam2 Information >
+< FE FHEIGHT1D Information >
+< FE Quad4 Information >
+< FE Hexa8 Information >
+< FE FRBE Information >
+< FE FRBE3 Information >
+< FE Trai3 Information >
+< FE Tetra4 Information >
+< FE Penta6 Information >
+< FE Shell9 Information >
+< FE Solid10 Information >
+< FE Solid26 Information >
+< FE Solid5 Information >
+< FE Bar1 Information >
+< FE Orientation Information >
+< FE output Information >
+< Epart Original Position Orientation Information >
+< FE Fcloads Information >
+< FE Fploads Information >
+< FE Nodal Force Information >
+< FE Ftloads Information >
+< FE Temperature Information >
+< FE HEATFLUX Information >
+< FE HEATGENERATION Information >
+< FE HEATCONVECTION Information >
+< FE Element Information >
+< FE NodeSet Information >
+0
+< ANCF Node BC Information >
+< ANCF Node Information >
+< ANCF Quad4 Information >
+< ANCF Beam2 Information >
+< Flex Contact Surface Information >
+< Flex Surface to Flex Surface Contact Information >
+< Flex Surface to Surface Contact Information >
+< Sphere to Flex Surface Contact Information >
+< Cylinder to Flex Surface Contact Information >
+< Flex Contact Curve Information >
+< Flex Curve to Flex Curve Contact Information >
+< Flex Curve to Flex Surface Contact Information >
+< Flex Curve to Surface Contact Information >
+< Sphere to Flex Curve Contact Information >
+< Flexible Line Information >
+< Rigid Point Information >
+< Flexible Point Information >
+< Rigid Line Information >
+< Flexible Patch Information >
+< 2D Cylinder to piston Contact >
+< 3D Cylinder to piston Contact >
+< Flexible MForce Information >
+< Flexible Modal Load Information >
+< General Flexible MForce Information >
+< General Flexible MForce EXT Information >
+< Flexible Modal Preload Information >
+< Flexible Modal Pressure Load >
+< Gear Contact information >
+< Gear Geometry information >
+< Gear Involute Geometry information >
+< Gear UV Node Data >
+< Gear Involute Contact information >
+< Bush Bearing information >
+< Constraint Bearing information >
+< Liner Contact information >
+< Force Coupler information >
+< Ball Bearing information >
+< Roller Bearing information >
+< Ball in torus Contact information >
+< Ball in cylinder Contact information >
+< Single Pin Bush Information >
+< Double Pin Bush Information >
+< Track assembly information >
+< Sprocket geometry information >
+< Roller geometry information >
+< Roller-Guard geometry information >
+< Tracklink geometry information >
+< Tracklink initial conditions >
+< Track grouser to sphere contact information >
+< Track contact Parameter >
+< Track contact force information >
+< Track force output information >
+< R2R contact Parameter >
+< Roller Geometry information >
+< General Roller Geometry information >
+< Guide Geometry information >
+< WPTOWP Geometry information >
+< R2R Tpart(segment) assembly information >
+< R2R FE(segment) Assembly information >
+< R2R Force output(Tpart) Request information >
+< Belt Geometry information >
+< Roller Geometry information >
+< Prism Roller Geometry information >
+< Crown Roller Geometry information >
+< Pulley Geometry information >
+< Guide Geometry information >
+< Flange Geometry information >
+< Belt assembled system information >
+< Belt-Pulley system contact force information >
+< Belt-Pulley system contact force request information >
+< Belt-Pulley system matrix force information >
+< Belt3D information >
+< Belt2D Information >
+0 60
+0 
+0 0
+< Chain assembly information >
+< Chain roller geometry information >
+< Chain sprocket geometry information >
+< Chain link geometry information >
+< Chain lateral guard geometry information >
+< Chain guide rail geometry information >
+< Chain Guide System information >
+< Chain force output information >
+< Control Cosimulation Information >
+2 1 0
+None
+None
+None
+None
+0 0 4 9600
+< Plant input Information >
+< GPlant input Information >
+< Plant output Information >
+< GPlant output Information >
+< Cosim Interface Information >
+< HAT information >
+< Driver information >
+< Driver input Information >
+< Driver output Information >
+< Cosim Information >
+< Media Transport System 2D Information >
+< Sheet 2D Information >
+< SheetBeam 2D Information >
+< Sheet to Sheet Contact 2D Information >
+< Flexible Fixed Roller 2D Information >
+< Flexible Movable Roller 2D Information >
+< Fixed Roller 2D Information >
+< Movable Roller 2D Information >
+< Arc Guide 2D Information >
+< Linear Guide 2D Information >
+< P-Guide Edge 2D Information >
+< Media Transport System 3D Information >
+< Sheet 3D Information >
+< Fixed Roller 3D Information >
+< Movable Roller 3D Information >
+< Arc Extrusion Guide 3D Information >
+< Linear Extrusion Guide 3D Information >
+< Circular Extrusion Guide 3D Information >
+< Surface Guide 3D Information >
+< Sphere Guide 3D Information >
+< Torus Guide 3D Information >
+< Sheet Force Information >
+< Motor & Signal Chart information >
+0 0
+< IC Information of Finite Element Body >
+< Variable Equations Information >
+< Differential Equations Information >
+< Spline Data >
+< Matrix Data >
+< Curve Data >
+< Array Information >
+< Profile Data >
+< Request Information >
+< RSensor Information >
+< Sensor Information >
+< 'INFO(1~15)' Flags in DDASSL Routine >
+0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0
+< Jacobian Flag Table with Iteration Counter >
+1 0 0 0 1 0 0 0 0 0 
+0 0 0 1 0 0 0 0 0 0 0 
+< Sensitivity Object Information >
+< Change Parameter Information >
+< Marker Information >
+1 2
+7
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+2 3
+7
+  6.500000000000040e+01  -6.143766421759910e+01   8.051275371915060e+01 
+  6.500000000000040e+01  -6.143766421759910e+01   8.151275371915060e+01 
+  6.600000000000040e+01  -6.143766421759910e+01   8.051275371915060e+01 
+0
+0 0
+0 0 0 0
+4 5
+1
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+5 6
+1
+ -1.377069330205956e-01  -9.483830275023308e-04  -1.605773488967731e+01 
+ -1.377069330205956e-01  -9.483830275023308e-04  -1.505773488967731e+01 
+  8.622930669794044e-01  -9.483830275023308e-04  -1.605773488967731e+01 
+0
+0 0
+0 0 0 0
+6 8
+2
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+7 9
+2
+ -5.919640455104513e-03   5.968912908911999e+00  -6.726662116849212e+00 
+ -5.919640455104513e-03   5.968912908911999e+00  -5.726662116849212e+00 
+  9.940803595448955e-01   5.968912908911999e+00  -6.726662116849212e+00 
+0
+0 0
+0 0 0 0
+8 10
+2
+ -5.919640455104513e-03  -3.503108709108800e+01  -2.726662116849212e+00 
+ -5.919640455104513e-03  -3.403108709108800e+01  -2.726662116849212e+00 
+  9.940803595448955e-01  -3.503108709108800e+01  -2.726662116849212e+00 
+0
+0 0
+0 0 0 0
+9 11
+2
+ -5.919640455104513e-03   5.968912908911999e+00  -1.172666211684921e+01 
+ -5.919640455104513e-03   5.968912908911999e+00  -1.072666211684921e+01 
+  9.940803595448955e-01   5.968912908911999e+00  -1.172666211684921e+01 
+0
+0 0
+0 0 0 0
+10 13
+3
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+11 14
+3
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+12 15
+3
+ -1.377069330206950e-01   9.483830280032635e-04   2.105773488967731e+01 
+ -1.377069330206950e-01   9.483830280032635e-04   2.205773488967731e+01 
+  8.622930669793050e-01   9.483830280032635e-04   2.105773488967731e+01 
+0
+0 0
+0 0 0 0
+13 17
+4
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+14 18
+4
+ -1.378278301992992e-01  -3.518177203446299e+01  -1.681185999924451e+01 
+ -1.378278301992992e-01  -3.518177203446299e+01  -1.581185999924451e+01 
+  8.621721698007008e-01  -3.518177203446299e+01  -1.681185999924451e+01 
+0
+0 0
+0 0 0 0
+15 20
+5
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+16 21
+5
+ -2.556687650618983e-01  -4.456687688084300e+01   3.515099387550899e+01 
+ -2.556687650618983e-01  -4.456687688084300e+01   3.615099387550899e+01 
+  7.443312349381017e-01  -4.456687688084300e+01   3.515099387550899e+01 
+0
+0 0
+0 0 0 0
+17 22
+5
+ -2.556338315530979e-01   5.543312311915111e+01  -1.934900612449100e+01 
+ -2.556338315530979e-01   5.543312311915111e+01  -1.834900612449100e+01 
+  7.443661684469021e-01   5.543312311915111e+01  -1.934900612449100e+01 
+0
+0 0
+0 0 0 0
+18 24
+6
+  0.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+  0.000000000000000e+00   0.000000000000000e+00   1.000000000000000e+00 
+  1.000000000000000e+00   0.000000000000000e+00   0.000000000000000e+00 
+0
+0 0
+0 0 0 0
+19 25
+6
+ -1.431224140446830e-05  -2.212958085489870e+01   1.546466761348881e-01 
+ -1.431224140446830e-05  -2.212958085489870e+01   1.154646676134888e+00 
+  9.999856877585955e-01  -2.212958085489870e+01   1.546466761348881e-01 
+0
+0 0
+0 0 0 0
+20 26
+6
+ -1.431224170289624e-05   2.202041914510130e+01   4.046466761349876e-01 
+ -1.431224170289624e-05   2.302041914510130e+01   4.046466761349876e-01 
+  9.999856877582971e-01   2.202041914510130e+01   4.046466761349876e-01 
+0
+0 0
+0 0 0 0
+< Display Finished >

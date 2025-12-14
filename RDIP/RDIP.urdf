@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="RDIP">
+    <link name="base_link">
+        <inertial>
+            <origin xyz="-5.371991352019698e-08 -0.07445264601165798 -0.04433758200876586" rpy="0.0 0.0 0.0" />
+            <mass value="0.29497678181670733" />
+            <inertia ixx="8.332051283318695e-05" iyy="8.251683263640384e-05" izz="8.465757623381132e-05" ixy="-2.2472647001856297e-11" iyz="8.334804444600396e-07" ixz="2.809828200275341e-10" />
+        </inertial>
+        <visual name="base_link_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_link_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="link_2">
+        <inertial>
+            <origin xyz="0.0002556687649948408 0.01965099015635828 0.04456687266324618" rpy="0.0 -0.0 0.0" />
+            <mass value="0.010781856875463005" />
+            <inertia ixx="1.5550078062705292e-05" iyy="1.5119027049761437e-05" izz="1.0167095288956977e-06" ixy="4.813095628907674e-10" iyz="-1.6350318985598942e-06" ixz="-3.35504206563236e-10" />
+        </inertial>
+        <visual name="link_2_visual">
+            <origin xyz="-0.12937000173727323 -0.025201667609860045 -2.3606642130151735e-05" rpy="-5.551115123126462e-17 2.7592281850215702e-15 -1.5707963267948968" />
+            <geometry>
+                <mesh filename="meshes/link_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="link_2_collision">
+            <origin xyz="-0.12937000173727323 -0.025201667609860045 -2.3606642130151735e-05" rpy="-5.551115123126462e-17 2.7592281850215702e-15 -1.5707963267948968" />
+            <geometry>
+                <mesh filename="meshes/link_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="link_3">
+        <inertial>
+            <origin xyz="-0.03522710538184461 0.002783638578783272 -0.00014859403125372595" rpy="0.0 -0.0 0.0" />
+            <mass value="0.1304342072921078" />
+            <inertia ixx="4.789743672558959e-05" iyy="2.8127467024824057e-05" izz="5.26440711241475e-05" ixy="-5.345548817431351e-06" iyz="1.293628788421805e-07" ixz="-1.6105993329532678e-07" />
+        </inertial>
+        <visual name="link_3_visual">
+            <origin xyz="0.07550000371915226 -0.11511585277599651 0.0902428508272669" rpy="1.5707963267948892 1.5707963267948915 0" />
+            <geometry>
+                <mesh filename="meshes/link_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="link_3_collision">
+            <origin xyz="0.07550000371915226 -0.11511585277599651 0.0902428508272669" rpy="1.5707963267948892 1.5707963267948915 0" />
+            <geometry>
+                <mesh filename="meshes/link_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="link_1">
+        <inertial>
+            <origin xyz="0.00012288161367810524 0.022329110393788536 0.011007853843750564" rpy="0.0 -0.0 0.0" />
+            <mass value="0.13533743406964155" />
+            <inertia ixx="3.131219326284358e-05" iyy="2.9653731345071887e-05" izz="2.864624872808382e-05" ixy="-1.1097137854763689e-08" iyz="-5.303572192669128e-07" ixz="-1.9912722790051303e-07" />
+        </inertial>
+        <visual name="link_1_visual">
+            <origin xyz="-0.06499999999999992 -0.05945562433784399 0.005029473100457178" rpy="-1.570796326794896 -4.1492234721878574e-30 -2.7155612215860015e-32" />
+            <geometry>
+                <mesh filename="meshes/link_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="link_1_collision">
+            <origin xyz="-0.06499999999999992 -0.05945562433784399 0.005029473100457178" rpy="-1.570796326794896 -4.1492234721878574e-30 -2.7155612215860015e-32" />
+            <geometry>
+                <mesh filename="meshes/link_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="base_link_Revolute-15" type="continuous">
+        <origin xyz="-8.881784197001253e-18 -0.07485712987975508 -0.004317129381306552" rpy="1.570796326794896 6.369904603786836e-15 4.148645693204538e-30" />
+        <parent link="base_link" />
+        <child link="link_1" />
+        <axis xyz="0.0 1.0 0.0" />
+    </joint>
+    <joint name="link_1_Revolute-16" type="continuous">
+        <origin xyz="0.0 0.023 -0.02450000000000001" rpy="-1.5707963267948966 -7.8886090522100655e-31 0.0" />
+        <parent link="link_1" />
+        <child link="link_2" />
+        <axis xyz="-7.975529894923202e-48 0.9999999999999999 9.860761315262648e-32" />
+    </joint>
+    <joint name="link_2_Revolute-17" type="continuous">
+        <origin xyz="3.000000000419334e-08 0.023499999999999997 0.1" rpy="1.5707963267948966 1.438217937560358e-31 -1.5707963267948966" />
+        <parent link="link_2" />
+        <child link="link_3" />
+        <axis xyz="-1.0 -5.295193965820619e-33 -3.944304526105059e-31" />
+    </joint>
+</robot>

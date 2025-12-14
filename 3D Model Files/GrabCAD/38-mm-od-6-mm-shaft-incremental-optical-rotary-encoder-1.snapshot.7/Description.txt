@@ -1,0 +1,17 @@
+38 mm OD, 6 mm Shaft, Incremental Optical Rotary Encoder
+
+Link to CAD files:
+https://grabcad.com/library/38-mm-od-6-mm-shaft-incremental-optical-rotary-encoder-1
+
+"Encoders are used in devices that need to operate quickly with high accuracy."
+Site providing information about encoders:
+https://www.akm.com/eu/en/products/rotation-angle-sensor/tutorial/role-encoder
+
+Certain variants of this don't come with a Z index and others do.
+
+Vendors:
+https://www.amazon.com/Diameter-Encoder-Different-Resolutions-2000PPR/dp/B01EWK93KQ/
+https://www.amazon.com/Polyurethane-Position-Measuring-Mounting-1000PPR200mm/dp/B07H28681F
+https://www.amazon.com/Incremental-Optical-Encoder-Collector-8-24NPN/dp/B07SHDPF3W
+
+#CAD #SolidWorks #3dmodel #OpticalRotaryEncoder #Incremental #ClosedLoop
